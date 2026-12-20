@@ -1,0 +1,9 @@
+# sql-snippets (antoine-bon8) local ignores
+build/
+.env.local
+Thumbs.db
+.DS_Store
+.env.*.local
+.direnv/
+*.db
+*.sqlite
